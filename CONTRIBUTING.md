@@ -23,9 +23,9 @@ Keep one independently reviewable outcome and one owner per shared contract. Mis
 
 ## Review and standing merge delegation
 
-Owner decision, 25 October 2026: agents may investigate, implement, obtain **fresh independent agent review**, repair and merge scoped implementation/policy changes in private `erniesg/spindle` into `main`, without another per-PR human permission request, when current required checks, acceptance evidence and dependencies pass, blockers are resolved, and rollback is understood. This supersedes the earlier no-autonomous-merge rule; it does not claim the product itself has an auto-merge platform.
+Owner decision, 25 October 2026: agents may investigate, implement, obtain **fresh independent agent review**, repair and merge scoped implementation/policy changes in private `erniesg/spindle` into `main`, without another per-PR human permission request, when current required checks, acceptance evidence and dependencies pass, blockers are resolved, and rollback is understood. Updated 2 January 2027: that review is required once, and only for payments, personal data, security and deletion; requested changes go on to production once staging works and the way back is ready. This supersedes the earlier no-autonomous-merge rule; it does not claim the product itself has an auto-merge platform.
 
-The exact current head/base must match the technical review and affected evidence. Implementers cannot self-approve. Governance changes receive independent review and relevant validation on the integrated policy revision before activation. Provider-enforced approvals/branch protection remain mandatory; never bypass a failing check. A child review does not prove an integrated parent. Required sensitive external effects still need their own authority.
+Where a review is required, it covers the changed code and the implementer cannot be the reviewer. After its findings are fixed, check the fixes; do not repeat reviews until nothing is found. Provider-enforced approvals/branch protection remain mandatory; never bypass a failing check. A child review does not prove an integrated parent. Required sensitive external effects still need their own authority.
 
 Owner-requested correction, 26 October 2026: default review/reset counts are not permission boundaries. Continue useful authorised repairs and independent review; never approve merely to finish a round. After repeated non-advancing repairs, diagnose the cause and independently assess a concrete changed approach before repeating implementation. A failed strategy does not permanently exhaust permission to solve the blocker. Preserve findings, attempts and scoped histories through restart/agent/branch/PR changes. Explicit owner finite/bounded allowances, pauses and resource limits remain binding unless the owner changes them.
 
@@ -35,7 +35,7 @@ Draft means still implementing, required acceptance/evidence missing, or a speci
 
 ### Exclusions and operational bounds
 
-No new spending/provisioning, expanded credential/publication access, destructive personal-data operations, Actions/runners activation, protection bypass, production deployment or destructive history rewrite is delegated here. Legacy data/secrets/automation/hosting remain excluded. Existing artifact approval is not general infrastructure authority. Release/deployment is separate from merge.
+No new spending/provisioning, expanded credential/publication access, destructive personal-data operations, Actions/runners activation, protection bypass or destructive history rewrite is delegated here. Legacy data/secrets/automation/hosting remain excluded. Existing artifact approval is not general infrastructure authority. Release/deployment is separate from merge.
 
 The workflow uses meaningful progress/review checkpoints and any explicit owner time/cost limit; no new numeric spending grant is implied. Preserve real budgets/pauses across continuation. A coordinator timeout requires effects reconciliation, not silent abandonment or replay. Keep work recoverable and report working / blocked / next action / retained resources at a scoped stop.
 
